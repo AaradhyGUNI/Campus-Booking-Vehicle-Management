@@ -1,57 +1,28 @@
-# 🚗 BROSKI - Campus Ride Sharing Platform ( WEB APP )
+# 🚗 BROSKI - Campus Ride Sharing & Vehicle Management
 
-BROSKI is a real-time ride-sharing and carpooling platform designed specifically for university campuses. It connects verified student drivers with student passengers for secure, affordable, and convenient transportation.
+A full-stack web application that enables students to book rides, manage campus transportation, and communicate in real time through a responsive interface.
 
-## ✨ Highlights
+> 📌 **Team Project** developed collaboratively.
 
-- Real-time ride tracking with Socket.io
-- Interactive maps using Leaflet & OpenStreetMap
-- Quick campus rides and long-distance carpooling
-- Fare negotiation system
-- UPI & Cash payment support
-- Driver earnings dashboard
-- JWT Authentication & Role-Based Access
-- OTP Email Verification
-- Disconnect Recovery & Session Restoration
+## ✨ Features
+- User Authentication
+- Ride Booking & Management
+- Real-Time Location Tracking
+- Interactive Maps (Leaflet)
+- Socket.io Integration
+- Responsive UI
 
----
-
-## 🛠 Tech Stack
-
-### Frontend
+## 🛠️ Tech Stack
 - HTML5
 - CSS3
-- JavaScript (ES6)
-
-### Backend
+- JavaScript
 - Node.js
 - Express.js
+- MongoDB
 - Socket.io
-
-### Database
-- MongoDB Atlas
-- Mongoose
-
-### Maps & Routing
 - Leaflet.js
-- OpenStreetMap
-- OSRM API
-- Nominatim API
 
-### Security
-- JWT Authentication
-- Bcrypt Password Hashing
-- Rate Limiting
-
----
-
-## 🏗 Architecture
-
-```mermaid
-graph LR
-A[Passenger] --> B[Node.js Backend]
-C[Driver] --> B
-B --> D[(MongoDB)]
-B --> E[Socket.io]
-E --> A
-E --> C
+## 👨‍💻 My Contributions
+- Developed the majority of the frontend interface.
+- Assisted with backend development.
+- Collaborated on testing, debugging, and project integration.
